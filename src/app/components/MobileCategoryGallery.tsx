@@ -6,7 +6,7 @@ const MobileCategoryGallery = () => {
   const categories = [
     {
       name: "Rings",
-      image: "/images/shop_on_budimg/ringbg.jpeg",
+      image: "/images/shop_on_budimg/ring.jpg",
       bgColor: "bg-pink-100"
     },
     {
@@ -16,12 +16,12 @@ const MobileCategoryGallery = () => {
     },
     {
       name: "Bangles",
-      image: "/images/shop_on_budimg/bangles.jpeg", 
+      image: "/images/shop_on_budimg/bangle.jpg", 
       bgColor: "bg-purple-100"
     },
     {
       name: "Bracelets",
-      image: "/images/shop_on_budimg/bracelet.jpeg",
+      image: "/images/shop_on_budimg/bracelet.jpg",
       bgColor: "bg-blue-100"
     },
     {
